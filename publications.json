@@ -51,7 +51,7 @@
   "id": "3118698",
   "year": "2026",
   "title": "Evidence for Neutrino Emission from X-Ray Bright Seyfert Galaxies in the Southern Hemisphere Using Enhanced Starting Track Events with IceCube",
-  "authors": "J. Lazar et al.",
+  "authors": "IceCube Collaboration (incl. J. Lazar)",
   "venue": "Astrophys.J.Lett.",
   "arxiv": "2602.10208",
   "doi": "10.3847/2041-8213/ae4aac",
@@ -192,6 +192,18 @@
   "kind": "paper"
  },
  {
+  "id": "3205478",
+  "year": "2026",
+  "title": "Resolving the Galactic Center Region's Gamma-Ray Emission and Searching for its Neutrino Counterpart with HAWC and IceCube",
+  "authors": "HAWC Collaboration (incl. J. Lazar)",
+  "venue": "Astrophys.J.Lett.",
+  "arxiv": "2609.22577",
+  "doi": "10.3847/2041-8213/aebecb",
+  "collab": true,
+  "featured": false,
+  "kind": "paper"
+ },
+ {
   "id": "3188206",
   "year": "2026",
   "title": "Search for an all-sky and a galactic ridge diffuse neutrino emission with the first 2 years of KM3NeT/ARCA data",
@@ -204,12 +216,36 @@
   "kind": "paper"
  },
  {
+  "id": "3237237",
+  "year": "2026",
+  "title": "Search for Coincidences between IceCube Sub-TeV Neutrinos and Sub-Threshold Gravitational Wave Events in the LIGO-Virgo-KAGRA Third Observing Run",
+  "authors": "IceCube Collaboration (incl. J. Lazar)",
+  "venue": "",
+  "arxiv": "2611.41349",
+  "doi": null,
+  "collab": true,
+  "featured": false,
+  "kind": "paper"
+ },
+ {
   "id": "3215459",
   "year": "2026",
   "title": "Search for High-Energy Neutrinos from Infrared Flares",
   "authors": "J. Lazar et al.",
   "venue": "",
   "arxiv": "2610.20163",
+  "doi": null,
+  "collab": true,
+  "featured": false,
+  "kind": "paper"
+ },
+ {
+  "id": "3236645",
+  "year": "2026",
+  "title": "Search for Neutrinos from Tidal Disruption Events with IceCube",
+  "authors": "IceCube Collaboration (incl. J. Lazar)",
+  "venue": "",
+  "arxiv": "2609.00657",
   "doi": null,
   "collab": true,
   "featured": false,
@@ -237,6 +273,18 @@
   "doi": null,
   "collab": true,
   "featured": true,
+  "kind": "paper"
+ },
+ {
+  "id": "3236979",
+  "year": "2026",
+  "title": "Simulation of atmospheric muons using the \\texttt{Daemonflux} model in the KM3NeT experiment and comparison to data",
+  "authors": "KM3NeT Collaboration (incl. J. Lazar)",
+  "venue": "",
+  "arxiv": "2612.03649",
+  "doi": null,
+  "collab": true,
+  "featured": false,
   "kind": "paper"
  },
  {
@@ -274,6 +322,18 @@
   "collab": true,
   "featured": false,
   "kind": "proceedings"
+ },
+ {
+  "id": "3237249",
+  "year": "2026",
+  "title": "Time-Integrated Searches for Sub-TeV Neutrino Sources with IceCube-DeepCore",
+  "authors": "IceCube Collaboration (incl. J. Lazar)",
+  "venue": "",
+  "arxiv": "2609.12055",
+  "doi": null,
+  "collab": true,
+  "featured": false,
+  "kind": "paper"
  },
  {
   "id": "3176506",
